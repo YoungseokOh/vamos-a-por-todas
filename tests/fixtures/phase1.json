@@ -1,0 +1,130 @@
+[
+  {
+    "competition_id": "historical-seoul-2026-startup",
+    "revision": 1,
+    "status": "CLOSED",
+    "solo_allowed": true,
+    "rules_checked": false,
+    "type": "product",
+    "kind": "historical",
+    "max_humans": 5,
+    "closes_at": "2026-05-13T18:00:00+09:00",
+    "url": "https://www.seoul.go.kr/news/news_notice.do?nttNo=453937"
+  },
+  {
+    "competition_id": "historical-seoul-2026-startup",
+    "revision": 1,
+    "status": "CLOSED",
+    "solo_allowed": true,
+    "rules_checked": false,
+    "type": "product",
+    "kind": "historical",
+    "max_humans": 5,
+    "closes_at": "2026-05-13T18:00:00+09:00",
+    "url": "https://data.seoul.go.kr/together/cpthb/cpthbQna.do"
+  },
+  {
+    "competition_id": "historical-mois-14",
+    "status": "CLOSED",
+    "rules_checked": false,
+    "type": "product",
+    "kind": "historical",
+    "url": "https://www.mois.go.kr/frt/bbs/type013/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000006&nttId=127805",
+    "revision": 1,
+    "qualifier_count": 45,
+    "source_note": "Initial count referenced by the July amendment."
+  },
+  {
+    "competition_id": "historical-mois-14",
+    "status": "CLOSED",
+    "rules_checked": false,
+    "type": "product",
+    "kind": "historical",
+    "url": "https://www.mois.go.kr/frt/bbs/type013/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000006&nttId=127805",
+    "revision": 2,
+    "qualifier_count": 44,
+    "source_note": "Official July amendment."
+  },
+  {
+    "revision": 1,
+    "status": "OPEN",
+    "min_humans": 1,
+    "solo_allowed": true,
+    "rules_checked": true,
+    "type": "product",
+    "kind": "synthetic",
+    "competition_id": "synthetic-solo",
+    "url": "https://example.invalid/solo",
+    "ratings": [
+      5,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "revision": 1,
+    "status": "OPEN",
+    "min_humans": 2,
+    "solo_allowed": false,
+    "rules_checked": true,
+    "type": "product",
+    "kind": "synthetic",
+    "competition_id": "synthetic-two-required",
+    "url": "https://example.invalid/two-required",
+    "max_humans": 4,
+    "ratings": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ]
+  },
+  {
+    "revision": 1,
+    "status": "OPEN",
+    "min_humans": 1,
+    "solo_allowed": true,
+    "rules_checked": false,
+    "type": "product",
+    "kind": "synthetic",
+    "competition_id": "synthetic-finals-unknown",
+    "url": "https://example.invalid/finals-unknown",
+    "max_humans": 4
+  },
+  {
+    "revision": 1,
+    "status": "OPEN",
+    "min_humans": 1,
+    "solo_allowed": true,
+    "rules_checked": true,
+    "type": "product",
+    "kind": "synthetic",
+    "competition_id": "synthetic-grade-unknown",
+    "url": "https://example.invalid/grade-unknown",
+    "ratings": [
+      5,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  }
+]

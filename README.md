@@ -12,7 +12,7 @@ Picture a team of seniors in their final semester. They have one shot at the com
 
 **Vamos a por todas** recreates that team as a system of AI agents.
 
-The goal is not to build another demo that submits something plausible. The goal is to build a team that researches, plans, implements, experiments, validates, presents, and submits — end to end, on its own — with the obsessive will to win that a desperate senior team brings to the table.
+The goal is to build a team that researches, plans, implements, experiments, validates, and prepares submissions with the determination of that senior team. The Head coordinates the work and tracks submission under the entrant’s authorization.
 
 ## What we are building
 
@@ -25,7 +25,7 @@ A self-directed multi-agent system that can:
 5. **Experiment** — test hypotheses, measure results, and keep what works.
 6. **Validate** — check correctness, robustness, and compliance against the official criteria.
 7. **Present** — produce the write-up, slides, and narrative that make the result convincing.
-8. **Submit** — deliver the final entry and own the outcome.
+8. **Submit** — prepare the final entry, confirm the organizer received it, and follow through on the outcome.
 
 ## The team we are trying to become
 
@@ -39,22 +39,15 @@ Failure is expected. Giving up on the reason for failure is not.
 
 ## Current status
 
-**Repository initialization.** This repository is being set up before any technical decisions are made.
+**Phase 1 · 국내 탐색과 자격 검증 시험.** 실제 참가자는 오영석 개인 1명입니다. 졸업을 앞둔 대학생 팀은 프로젝트의 태도를 설명하는 비유입니다. 국내 정부·공공기관 공모전부터 탐색하며, 국내팀과 별도 해외팀은 동일한 Head Agent에 보고합니다.
 
-The following are intentionally **undecided** and will be chosen later, based on the first challenge we target:
-
-- Technical stack and frameworks
-- Agent roles, topology, and coordination protocol
-- System architecture and runtime
-- Tooling for experiments, evaluation, and submission
-
-Nothing here should be read as a commitment to a particular implementation yet. The philosophy comes first; the engineering follows the problem.
+[설계 Wiki 시작하기](docs/wiki/README.md) · [Phase 1 시험·재현](docs/wiki/research/phase1-trial.md) · [단계별 로드맵과 검증](docs/wiki/decisions/roadmap.md)
 
 ## Repository conventions
 
 - Default branch: `main`
 - License: not yet chosen
-- Language for code and documentation: English
+- 설계 문서와 운영 설명은 한국어, 코드 식별자와 상태값은 영어를 기본으로 합니다.
 
 ## A note on the name
 
